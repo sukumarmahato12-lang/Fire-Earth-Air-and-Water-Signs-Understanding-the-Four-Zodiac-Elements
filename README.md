@@ -30,6 +30,7 @@ Aries is known for its bold personality, independence, and enthusiasm. Aries ind
 ### Leo (July 23 – August 22)
 
 Leo represents confidence, creativity, generosity, and self-expression. Leo personalities are traditionally associated with leadership and a desire to inspire others.
+
 Additional Information){https://zealer.co.in/}
 ### Sagittarius (November 22 – December 21)
 
